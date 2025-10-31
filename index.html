@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menai High School Canteen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="java.js"></script>
+  <form action="index.php" method="POST">
+  <input type="text" name="username" placeholder="Enter name">
+  <input type="password" name="password" placeholder="Enter password">
+  <button type="submit">Submit</button>
+</form>
+
+</head> 
+<title>Menai High School Canteen</title>
+<body>
+   <div class="banner">
+   Welcome to Menai High School Online Canteen Orderings
+ </div>
+
+ <div class="intro">
+   Hungry for fresh and tasty snacks? Menai High School Canteen is more than just a place to grab food.
+   We are a place where you can get vegan, vegetarian and halal friendly food.
+   Whether it is a cold or hot day we will always have something to offer.
+   We provide healthy and nutritious options while providing some sweet treats.
+   Explore our menu, learn about our food options, and find out what you would like to eat through our canteen website.
+ </div>
+
+  <div class="cart">
+    <h2>🛒 Shopping Cart</h2>
+    <ul id="cart-list"></ul>
+    <p><strong>Total: $<span id="total">0.00</span></strong></p>
+  </div>
+
+ <h2>Breakfast</h2>
+
+  <div class="menu">
+    <div class="item">
+      <img src="toast.png" alt="Toast">
+      <div class="price">$3.00</div>
+      <button class="add-btn" onclick="addToCart('Toast', 3.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="banana.png" alt="Banana Bread">
+      <div class="price">$4.00</div>
+      <button class="add-btn" onclick="addToCart('Banana Bread', 4.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="yogurt.png" alt="Yogurt">
+      <div class="price">$5.00</div>
+      <button class="add-btn" onclick="addToCart('Yogurt', 5.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="pancake.png" alt="3 Pancakes">
+      <div class="price">$6.00</div>
+      <button class="add-btn" onclick="addToCart('3 Pancakes', 6.00)">Add to Cart</button>
+    </div>
+      <div class="menu">
+    <div class="item">
+      <img src="toastie.png" alt="Toastie">
+      <div class="price">$5.50</div>
+      <button class="add-btn" onclick="addToCart('Toastie', 5.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="wrap.png" alt="Brekky Wrap">
+      <div class="price">$8.00</div>
+      <button class="add-btn" onclick="addToCart('Brekky Wrap', 8.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="fruit.png" alt="Fruit Cup">
+      <div class="price">$6.00</div>
+      <button class="add-btn" onclick="addToCart('Fruit Cup', 6.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="muffin.png" alt="Sausage & Egg Muffin">
+      <div class="price">$8.00</div>
+      <button class="add-btn" onclick="addToCart('Sausage & Egg Muffin', 8.00)">Add to Cart</button>
+    </div>
+
+ <h3>Lunch</h3>
+
+  <div class="menu">
+    <div class="item">
+      <img src="sandwich.png" alt="Sandwich">
+      <div class="price">$6.50</div>
+      <button class="add-btn" onclick="addToCart('Sandwich', 6.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="pie.png" alt="Meat Pie">
+      <div class="price">$5.00</div>
+      <button class="add-btn" onclick="addToCart('Meat Pie', 5.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="sausage.png" alt="Sausage Roll">
+      <div class="price">$6.50</div>
+      <button class="add-btn" onclick="addToCart('Sausage Roll', 6.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="noodles.png" alt="Cup Noodles">
+      <div class="price">$5.00</div>
+      <button class="add-btn" onclick="addToCart('Cup Noodles', 5.00)">Add to Cart</button>
+    </div>
+
+ <h4>Drinks</h4>
+
+  <div class="menu">
+    <div class="item">
+      <img src="juice.png" alt="Juice Box">
+      <div class="price">$3.50</div>
+      <button class="add-btn" onclick="addToCart('Juice Box', 3.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="sprite.png" alt="Sprite">
+      <div class="price">$2.50</div>
+      <button class="add-btn" onclick="addToCart('Sprite', 2.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="coke.png" alt="Coke">
+      <div class="price">$2.50</div>
+      <button class="add-btn" onclick="addToCart('Coke', 2.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="fanta.png" alt="Fanta">
+      <div class="price">$2.50</div>
+      <button class="add-btn" onclick="addToCart('Fanta', 2.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="coffee.png" alt="Hot Chocolate">
+      <div class="price">$4.00</div>
+      <button class="add-btn" onclick="addToCart('Hot Chocolate', 4.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="aloe.png" alt="Aloe Drink">
+      <div class="price">$7.80</div>
+      <button class="add-btn" onclick="addToCart('Aloe Drink', 7.80)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="water.png" alt="Water Bottle">
+      <div class="price">$2.50</div>
+      <button class="add-btn" onclick="addToCart('Water Bottle', 2.50)">Add to Cart</button>
+    </div>
+  
+</div>
+
+ <h5>Chips</h5>
+
+  <div class="menu">
+    <div class="item">
+      <img src="lays.png" alt="Lays Classic Chips">
+      <div class="price">$4.50</div>
+      <button class="add-btn" onclick="addToCart('Lays Classic Chips', 4.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="doritos.png" alt="Doritos Chips">
+      <div class="price">$5.00</div>
+      <button class="add-btn" onclick="addToCart('Doritos Chips', 5.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="pretzels.png" alt="Pretzels">
+      <div class="price">$4.00</div>
+      <button class="add-btn" onclick="addToCart('Pretzels', 4.00)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="takis.png" alt="Takis">
+      <div class="price">$4.00</div>
+      <button class="add-btn" onclick="addToCart('Takis', 4.00)">Add to Cart</button>
+    </div>
+
+ <h6>Frozen</h6>
+
+  <div class="menu">
+    <div class="item">
+      <img src="jelly.png" alt="Jelly Cup">
+      <div class="price">$4.50</div>
+      <button class="add-btn" onclick="addToCart('Jelly Cup', 4.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="nippy.png" alt="Nippy Juice Cup">
+      <div class="price">$4.50</div>
+      <button class="add-btn" onclick="addToCart('Nippy Juice Cup', 4.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="tnt.png" alt="TNT Blast">
+      <div class="price">$4.50</div>
+      <button class="add-btn" onclick="addToCart('TNT Blast', 4.50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="snapstick.png" alt="Snapstick">
+      <div class="price">$4.50</div>
+      <button class="add-btn" onclick="addToCart('Snapstick', 4.50)">Add to Cart</button>
+    </div>
+
+</body>
+</html>
